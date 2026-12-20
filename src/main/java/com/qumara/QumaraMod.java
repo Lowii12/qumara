@@ -3,7 +3,7 @@ package com.qumara;
 import com.qumara.entity.QumaraEntity;
 import com.qumara.registry.ModSounds;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.entity.FabricDefaultAttributeRegistry;
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
