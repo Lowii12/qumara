@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "qumara",
+  "version": "${version}",
+  "name": "Qumara",
+  "description": "El jefe Qumara: planta carnivora gigante con barra de vida propia, ataques y musica de jefe.",
+  "authors": ["Tu nombre"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.qumara.QumaraMod"],
+    "client": ["com.qumara.client.QumaraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": "*"
+  }
+}

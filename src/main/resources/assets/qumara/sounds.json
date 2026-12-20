@@ -1,0 +1,12 @@
+{
+  "entity.qumara.ambient": { "sounds": [ { "name": "qumara:mob/ambient" } ] },
+  "entity.qumara.hurt":    { "sounds": [ { "name": "qumara:mob/hurt" } ] },
+  "entity.qumara.death":   { "sounds": [ { "name": "qumara:mob/death" } ] },
+  "entity.qumara.spawn":   { "sounds": [ { "name": "qumara:mob/spawn" } ] },
+  "entity.qumara.step":    { "sounds": [ { "name": "qumara:mob/step" } ] },
+  "entity.qumara.swipe":   { "sounds": [ { "name": "qumara:mob/swipe" } ] },
+  "entity.qumara.bite":    { "sounds": [ { "name": "qumara:mob/bite" } ] },
+  "entity.qumara.tongue":  { "sounds": [ { "name": "qumara:mob/tongue" } ] },
+  "entity.qumara.roots":   { "sounds": [ { "name": "qumara:mob/roots" } ] },
+  "music.qumara.boss":     { "sounds": [ { "name": "qumara:music/boss", "stream": true } ] }
+}
